@@ -1,0 +1,64 @@
+# CLAUDE.md
+
+> The agent reads this file at the start of every session. Keep it short, current and specific.
+> If you explain something to the agent twice, it belongs here.
+
+## Product
+
+- **What it is (one sentence):** [e.g. A mobile app that helps salaried employees see their full financial picture and what to do next.]
+- **Who it is for:** [one specific person, not "everyone"]
+- **The one job it must do well:** [the core action a user comes back for]
+- **Not in scope (v1):** [list what you are deliberately NOT building]
+
+## Stack
+
+- Frontend: [e.g. Expo SDK 54, expo-router, TypeScript]
+- Backend: [e.g. Express 5 on Railway]
+- Database: [e.g. Postgres with Drizzle ORM]
+- Auth: [e.g. Clerk, phone OTP]
+- Analytics: [e.g. PostHog or Mixpanel]
+- Payments: [e.g. RevenueCat for in-app subscriptions]
+- Hosting: [e.g. Vercel for web, EAS Build for iOS]
+
+## Commands
+
+- Install: `[npm install]`
+- Run locally: `[npx expo start]` / `[npm run dev]`
+- Type check: `[npx tsc --noEmit]`
+- Tests: `[npm test]`
+- Database migration: `[npx drizzle-kit push]`
+- Deploy backend: `[git push (auto-deploys)]`
+- Build iOS: `[npx eas-cli build --platform ios --profile production]`
+
+## Project map
+
+- `app/` screens and routes
+- `components/` shared UI
+- `server/` API routes and business logic
+- `shared/` types and schema shared by app and server
+- [add the folders that matter]
+
+## Conventions
+
+- TypeScript strict. No `any` unless commented why.
+- One component per file. Screens stay thin; logic lives in hooks or `lib/`.
+- All money values stored as integers in the smallest unit (halalas, cents).
+- All user-facing text supports Arabic (RTL) and English.
+- Every new screen fires a `screen_viewed` event. Every key action fires one event (see analytics plan).
+- [your rules]
+
+## Design
+
+- Colors: [background, surface, text, accent hex values]
+- Font: [family]
+- Tone of copy: [e.g. direct, warm, no jargon, Saudi dialect for Arabic]
+
+## Things the agent got wrong before (do not repeat)
+
+- [e.g. Do not use Expo Go; this app uses custom native modules. Use a dev build.]
+- [e.g. Install Expo packages with `npx expo install`, never plain npm, to keep versions aligned with the SDK.]
+- [e.g. Never hardcode API URLs; read from `process.env.EXPO_PUBLIC_API_URL`.]
+
+## Current focus
+
+- [What we are building this week. Update it every week.]
