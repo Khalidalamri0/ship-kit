@@ -15,9 +15,9 @@
 - Frontend: [e.g. Expo SDK 54, expo-router, TypeScript]
 - Backend: [e.g. Express 5 on Railway]
 - Database: [e.g. Postgres with Drizzle ORM]
-- Auth: [e.g. Clerk, phone OTP]
+- Auth: [e.g. Clerk for sessions, Authentica for OTP and Nafath]
 - Analytics: [e.g. PostHog or Mixpanel]
-- Payments: [e.g. RevenueCat for in-app subscriptions]
+- Payments: [e.g. Stream for payment links and subscriptions, RevenueCat for in-app purchases]
 - Hosting: [e.g. Vercel for web, EAS Build for iOS]
 
 ## Commands

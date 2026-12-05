@@ -9,8 +9,10 @@ Chosen for one thing: one person can build, ship and maintain it.
 | Language | TypeScript (strict) | The type checker catches most of what the agent gets wrong. |
 | Backend | Express on Railway | Push to GitHub, it deploys. Logs and env vars in one place. |
 | Database | Postgres + Drizzle ORM | Schema in code, shared between app and server, migrations the agent can write. |
-| Auth | Clerk | Phone/email OTP and sessions without building auth yourself. |
-| Payments | RevenueCat | In-app subscriptions across iOS and Android without touching receipts. |
+| Sign-in | Clerk | Sessions and user management without building auth yourself. |
+| Saudi verification | Authentica | OTP over SMS, WhatsApp or email, plus Nafath, through one API built for the Saudi market. |
+| Payments | Stream | Payment links, subscriptions and installments, with ZATCA-ready invoicing. For services and anything sold outside the app stores. |
+| In-app subscriptions | RevenueCat | Apple and Google in-app purchases without touching receipts. Required for digital goods sold inside iOS apps. |
 | Analytics | Mixpanel or PostHog | Funnels from day 1. PostHog adds session recordings. |
 | AI features | OpenAI or Anthropic API, called from the server only | Keys never ship inside the app. |
 
